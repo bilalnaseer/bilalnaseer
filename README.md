@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://websensepro.com"><img src="https://img.shields.io/badge/Website-websensepro.com-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://www.linkedin.com/in/bilal-naseer/"><img src="https://img.shields.io/badge/LinkedIn-Bilal_Naseer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.youtube.com/websensepro"><img src="https://img.shields.io/badge/YouTube-@websensepro-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://www.shopify.com/partners/directory/partner/websensepro1"><img src="https://img.shields.io/badge/Shopify_Partner-WebSensePro-95BF47?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify Partner"/></a>
 </p>
@@ -64,8 +65,9 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bilalnaseer&show_icons=true&theme=tokyonight&hide_border=true" alt="Bilal's GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilalnaseer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165"/>
+  <a href="https://github.com/bilalnaseer?tab=followers"><img src="https://img.shields.io/github/followers/bilalnaseer?label=Followers&style=for-the-badge&logo=github&color=2563eb&labelColor=1e293b" alt="Followers"/></a>
+  <a href="https://github.com/bilalnaseer/n8n-free"><img src="https://img.shields.io/github/stars/bilalnaseer/n8n-free?label=n8n-free%20stars&style=for-the-badge&logo=github&color=gold&labelColor=1e293b" alt="n8n-free stars"/></a>
+  <a href="https://github.com/bilalnaseer/wsp-wordpress-mcp"><img src="https://img.shields.io/github/stars/bilalnaseer/wsp-wordpress-mcp?label=wordpress-mcp%20stars&style=for-the-badge&logo=github&color=gold&labelColor=1e293b" alt="wsp-wordpress-mcp stars"/></a>
 </p>
 
 ---
@@ -73,6 +75,7 @@
 ### 🤝 Connect with me
 
 <p>
+  <a href="https://www.linkedin.com/in/bilal-naseer/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://websensepro.com"><img src="https://img.shields.io/badge/Website-2563eb?style=flat&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://www.youtube.com/websensepro"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://www.shopify.com/partners/directory/partner/websensepro1"><img src="https://img.shields.io/badge/Shopify_Partner-95BF47?style=flat&logo=shopify&logoColor=white" alt="Shopify Partner"/></a>
