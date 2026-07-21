@@ -1,16 +1,81 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Bilal Naseer</h1>
 
-<!--
-**bilalnaseer/bilalnaseer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Founder &amp; CEO of <a href="https://websensepro.com">WebSensePro</a></b> — a digital media agency &amp; <a href="https://www.shopify.com/partners/directory/partner/websensepro1">Shopify Partner</a>.<br/>
+  Building free, open-source tools that connect <b>AI agents</b> to the platforms you already use.
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://websensepro.com"><img src="https://img.shields.io/badge/Website-websensepro.com-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://www.youtube.com/websensepro"><img src="https://img.shields.io/badge/YouTube-@websensepro-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://www.shopify.com/partners/directory/partner/websensepro1"><img src="https://img.shields.io/badge/Shopify_Partner-WebSensePro-95BF47?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify Partner"/></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 About me
+
+- 🏢 **CEO of WebSensePro** — growing a digital media agency and an official **Shopify Partner**.
+- 🤖 I build **open-source AI-agent tooling** — MCP servers, automation, and WordPress/Shopify integrations.
+- 🎥 I teach what I build on **[YouTube @websensepro](https://www.youtube.com/websensepro)**.
+- 🌱 Currently focused on the **Model Context Protocol (MCP)** and self-hosted automation.
+
+---
+
+### ⭐ Featured Projects
+
+#### 🔥 [n8n-free](https://github.com/bilalnaseer/n8n-free) — Host n8n for **FREE** on Google Cloud
+> A step-by-step guide + setup to self-host the [n8n](https://n8n.io) automation platform on Google Cloud at **zero cost** — run unlimited workflows without a subscription.
+
+<p>
+  <a href="https://github.com/bilalnaseer/n8n-free"><img src="https://img.shields.io/github/stars/bilalnaseer/n8n-free?style=social" alt="Stars"/></a>
+  <a href="https://github.com/bilalnaseer/n8n-free/network/members"><img src="https://img.shields.io/github/forks/bilalnaseer/n8n-free?style=social" alt="Forks"/></a>
+  <img src="https://img.shields.io/badge/⭐_100%2B_stars-gold?style=flat" alt="100+ stars"/>
+</p>
+
+#### 🔌 [wsp-wordpress-mcp](https://github.com/bilalnaseer/wsp-wordpress-mcp) — Free WordPress MCP Plugin
+> A free, open-source WordPress plugin that lets **any MCP-compatible AI agent** (Claude, ChatGPT, Cursor, Claude Code) perform real actions on your site — **145+ tools** across posts, pages, media, WooCommerce, Elementor, ACF, Gravity Forms &amp; more.
+>
+> 🌐 **[freewordpressmcp.com](https://freewordpressmcp.com)** · 📂 **[Abilities Directory](https://freewordpressmcp.com/abilities-directory)**
+
+<p>
+  <a href="https://github.com/bilalnaseer/wsp-wordpress-mcp"><img src="https://img.shields.io/github/stars/bilalnaseer/wsp-wordpress-mcp?style=social" alt="Stars"/></a>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white" alt="WordPress"/>
+  <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-000000?style=flat" alt="MCP"/>
+</p>
+
+---
+
+### 🛠️ Tech &amp; Tools
+
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress"/>
+  <img src="https://img.shields.io/badge/Shopify-95BF47?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify"/>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=bilalnaseer&show_icons=true&theme=tokyonight&hide_border=true" alt="Bilal's GitHub stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bilalnaseer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165"/>
+</p>
+
+---
+
+### 🤝 Connect with me
+
+<p>
+  <a href="https://websensepro.com"><img src="https://img.shields.io/badge/Website-2563eb?style=flat&logo=googlechrome&logoColor=white" alt="Website"/></a>
+  <a href="https://www.youtube.com/websensepro"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://www.shopify.com/partners/directory/partner/websensepro1"><img src="https://img.shields.io/badge/Shopify_Partner-95BF47?style=flat&logo=shopify&logoColor=white" alt="Shopify Partner"/></a>
+</p>
+
+<p align="center"><i>💡 Open to collaborations on AI-agent tooling, WordPress, and Shopify projects.</i></p>
