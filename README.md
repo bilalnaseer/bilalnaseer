@@ -35,9 +35,11 @@
 </p>
 
 #### 🔌 [wsp-wordpress-mcp](https://github.com/bilalnaseer/wsp-wordpress-mcp) — Free WordPress MCP Plugin
-> A free, open-source WordPress plugin that lets **any MCP-compatible AI agent** (Claude, ChatGPT, Cursor, Claude Code) perform real actions on your site — **145+ tools** across posts, pages, media, WooCommerce, Elementor, ACF, Gravity Forms &amp; more.
+> A free, open-source WordPress plugin that lets **any MCP-compatible AI agent** (Claude, ChatGPT, Cursor, Codex) perform real actions on your site — **311 tools** across posts, pages, media, WooCommerce, Elementor, ACF, SEO, forms &amp; more.
 >
-> 🌐 **[freewordpressmcp.com](https://freewordpressmcp.com)** · 📂 **[Abilities Directory](https://freewordpressmcp.com/abilities-directory)**
+> 🚀 **4000+ WordPress websites** use it · Latest release: **v3.0.6**
+>
+> 🌐 **[wspmcp.com](https://wspmcp.com)** · 📂 **[Abilities Directory](https://wspmcp.com/abilities-directory/)** · ⬇️ **[WordPress.org](https://wordpress.org/plugins/wsp-mcp-ai-agents-connector/)**
 
 <p>
   <a href="https://github.com/bilalnaseer/wsp-wordpress-mcp"><img src="https://img.shields.io/github/stars/bilalnaseer/wsp-wordpress-mcp?style=social" alt="Stars"/></a>
