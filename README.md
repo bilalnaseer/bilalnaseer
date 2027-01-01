@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Bilal Naseer</h1>
 
 <p align="center">
-  <b>Founder &amp; CEO of <a href="https://websensepro.com">WebSensePro</a></b> — a digital media agency &amp; <a href="https://www.shopify.com/partners/directory/partner/websensepro1">Shopify Partner</a>.<br/>
+  <b>Founder &amp; CEO of <a href="https://websensepro.com">WebSensePro</a></b> — a digital media agency &amp; <a href="https://apps.shopify.com/partners/websensepro1">Shopify Partner</a>.<br/>
   Building free, open-source tools that connect <b>AI agents</b> to the platforms you already use.
 </p>
 
