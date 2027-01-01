@@ -9,7 +9,7 @@
   <a href="https://websensepro.com"><img src="https://img.shields.io/badge/Website-websensepro.com-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://www.linkedin.com/in/bilal-naseer/"><img src="https://img.shields.io/badge/LinkedIn-Bilal_Naseer-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://www.youtube.com/websensepro"><img src="https://img.shields.io/badge/YouTube-@websensepro-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <a href="https://www.shopify.com/partners/directory/partner/websensepro1"><img src="https://img.shields.io/badge/Shopify_Partner-WebSensePro-95BF47?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify Partner"/></a>
+  <a href="https://apps.shopify.com/partners/websensepro1"><img src="https://img.shields.io/badge/Shopify_Partner-WebSensePro-95BF47?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify Partner"/></a>
 </p>
 
 ---
