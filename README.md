@@ -80,7 +80,6 @@
   <a href="https://www.linkedin.com/in/bilal-naseer/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://websensepro.com"><img src="https://img.shields.io/badge/Website-2563eb?style=flat&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://www.youtube.com/websensepro"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white" alt="YouTube"/></a>
-  <a href="https://www.shopify.com/partners/directory/partner/websensepro1"><img src="https://img.shields.io/badge/Shopify_Partner-95BF47?style=flat&logo=shopify&logoColor=white" alt="Shopify Partner"/></a>
 </p>
 
 <p align="center"><i>💡 Open to collaborations on AI-agent tooling, WordPress, and Shopify projects.</i></p>
